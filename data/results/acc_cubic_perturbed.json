@@ -1,0 +1,13 @@
+{
+  "acc_cubic": 0.5841576457023621,
+  "correct_count": 9800539,
+  "total_sequences": 16777216,
+  "sigma_rel": 0.48055000000000003,
+  "rng_seed": 7,
+  "history": [
+    {
+      "sigma": 0.48055000000000003,
+      "acc_cubic": 0.5841576457023621
+    }
+  ]
+}

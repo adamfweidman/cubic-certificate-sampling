@@ -1,0 +1,7 @@
+{
+  "acc_cubic": 0.9375690817832947,
+  "correct_count": 15729799,
+  "total_sequences": 16777216,
+  "seed": 123,
+  "wandb_artifact": "gbmi/MaxOf4-3000-steps/MaxOf4-3000-steps-007d04746e94cda76ff1fef7add570f8:latest"
+}

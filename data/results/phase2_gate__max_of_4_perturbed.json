@@ -1,0 +1,10 @@
+{
+  "pred_acc": 0.5841576457023621,
+  "truth_acc": 0.5841576457023621,
+  "diff": 0.0,
+  "tol": 1e-12,
+  "correct": 9800539,
+  "total": 16777216,
+  "passed": true,
+  "L_cubic": "../data/L_cubic/max_of_4_perturbed.pt"
+}

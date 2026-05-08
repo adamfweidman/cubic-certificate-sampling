@@ -1,0 +1,18 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+
+# Upstream paper repo (cloned separately by user)
+gbmi-repo/
+
+# Large data not committed
+data/checkpoints/*.pt
+data/L_cubic/*.pt
+data/results/lightning_logs/
+
+# Working artifacts
+code/artifacts/
+
+# OS
+.DS_Store
